@@ -1,0 +1,7 @@
+{
+  "name": "Gamification V 1.0.0 | Final",
+  "description": "A high-fidelity RTL gamification dashboard for quick commerce platforms featuring leaderboards, daily missions, reward redemption, and a wheel of fortune.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
